@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ballot
+      POSTGRES_PASSWORD: ballot
+      POSTGRES_DB: ballot
+    ports:
+      - "127.0.0.1:54329:5432"
+    volumes:
+      - ballot_data:/var/lib/postgresql/data
+volumes:
+  ballot_data:

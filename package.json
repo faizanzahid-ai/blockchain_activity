@@ -1,0 +1,42 @@
+{
+  "name": "open-ballot",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": "^22.12 || ^24.0" },
+  "scripts": {
+    "chain": "hardhat node",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "seed:local": "hardhat run scripts/seed.ts --network localhost",
+    "api": "tsx server/index.ts",
+    "dev": "vite --config vite.config.ts",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p web/tsconfig.json",
+    "build": "npm run typecheck && vite build --config vite.config.ts"
+  },
+  "dependencies": {
+    "dotenv": "16.5.0",
+    "ethers": "6.13.5",
+    "express": "5.1.0",
+    "pg": "8.16.3",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "3.0.8",
+    "@types/express": "5.0.3",
+    "@types/mocha": "10.0.10",
+    "@types/node": "^22.15.0",
+    "@types/pg": "8.15.5",
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.6",
+    "@vitejs/plugin-react": "^4.7.0",
+    "hardhat": "^2.26.3",
+    "solc": "0.8.28",
+    "ts-node": "10.9.2",
+    "tsx": "^4.20.3",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.6"
+  }
+}
